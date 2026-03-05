@@ -320,3 +320,4 @@ docker-compose down -v
 ## 👨‍💻 Geliştirici
 
 Bu proje, Kafka, Elasticsearch ve Kibana kullanarak gerçek zamanlı veri işleme ve analiz sistemini gösteren bir örnek uygulamadır.
+# kafka-elasticsearch-kibbana-projesi-
